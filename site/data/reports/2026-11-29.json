@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Does Task Framing Change How Claude Code Works? A Preliminar",
-   "text": "今日未歸戶最熱討論（hn、熱度 3448），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 3464），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   }
@@ -32,13 +32,13 @@
    {
     "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
     "source": "hn",
-    "heat": 3448.5,
+    "heat": 3463.5,
     "url": "https://news.ycombinator.com/item?id=50676390"
    },
    {
     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
     "source": "hn",
-    "heat": 1045.5,
+    "heat": 1056.0,
     "url": "https://news.ycombinator.com/item?id=50676752",
     "what": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the c"
    },
@@ -98,7 +98,7 @@
    "title": "設計稿 → AI 原型工作流（Figma × Claude）",
    "status": "ongoing",
    "domain": "uiux",
-   "heat_today": 125.5,
+   "heat_today": 130.0,
    "heat_trend": [
     0,
     0,
@@ -106,24 +106,24 @@
     0,
     0,
     0,
-    125.5
+    130.0
    ]
   }
  ],
  "radar": [
   {
    "title": "Audible removes download option for purchased audiobooks",
-   "note": "hn · 熱度 1540（未歸戶）",
+   "note": "hn · 熱度 1566（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50676723"
   },
   {
    "title": "Farewell",
-   "note": "hn · 熱度 1316（未歸戶）",
+   "note": "hn · 熱度 1322（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50676672"
   },
   {
    "title": "Silently degrading the model's capabilities is sabotage",
-   "note": "hn · 熱度 962（未歸戶）",
+   "note": "hn · 熱度 992（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50678901"
   },
   {
@@ -137,9 +137,9 @@
    "url": "https://github.com/firecrawl/firecrawl"
   },
   {
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "note": "hn · 熱度 511（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50681616"
+   "title": "Gmail \"Send as\" ends January 2027",
+   "note": "hn · 熱度 534（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50681509"
   }
  ],
  "data_quality": [

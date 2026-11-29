@@ -51,7 +51,7 @@
    "slug": "design-ai-prototyping",
    "display": "設計稿 → AI 原型工作流（Figma × Claude）",
    "label": "Figma",
-   "weight": 125.5,
+   "weight": 130.0,
    "status": "ongoing",
    "domain": "uiux",
    "last_seen": "2026-11-29"
@@ -60,7 +60,7 @@
    "slug": "design-ai-prototyping#1",
    "display": "設計稿 → AI 原型工作流（Figma × Claude）",
    "label": "AI Prototyping",
-   "weight": 87.8,
+   "weight": 91.0,
    "status": "ongoing",
    "domain": "uiux",
    "last_seen": "2026-11-29"
