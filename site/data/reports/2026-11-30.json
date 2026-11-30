@@ -1,0 +1,172 @@
+{
+ "date": "2026-11-30",
+ "weekday": "一",
+ "generated": "template",
+ "tech_intro": {
+  "id": "be-db-index",
+  "domain": "backend",
+  "term": "資料庫索引",
+  "tagline": "書的目錄：查得快，但每次改書都要更新目錄",
+  "intro": [
+   "索引讓查詢從全表掃描（一頁頁翻）變成目錄查找（直接翻到那頁），千萬筆資料的查詢從秒級降到毫秒級。",
+   "代價是寫入變慢（每次 INSERT/UPDATE 都要同步維護索引）與空間佔用。「哪些欄位該建索引」看查詢模式：WHERE、JOIN、ORDER BY 常客優先，低區分度欄位（如性別）通常不值得。"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "Use The Index, Luke（SQL 索引聖經）",
+    "url": "https://use-the-index-luke.com/"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] Google Antigravity ACP using \"custom-agent\" consumes 4x quot",
+   "text": "今日未歸戶最熱討論（hn、熱度 2352），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "source": "hn",
+    "heat": 2352.0,
+    "url": "https://news.ycombinator.com/item?id=50686688",
+    "what": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru..."
+   },
+   {
+    "title": "Google account banned due to Gemini usage?",
+    "source": "hn",
+    "heat": 2281.5,
+    "url": "https://news.ycombinator.com/item?id=50687973",
+    "what": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned woul"
+   },
+   {
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "source": "hn",
+    "heat": 1827.0,
+    "url": "https://news.ycombinator.com/item?id=50691466",
+    "what": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened "
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "sections": {
+  "ai": [],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [
+  {
+   "slug": "claude-code-skills-eco",
+   "title": "Claude Code skills 生態爆發",
+   "status": "ongoing",
+   "domain": "ai",
+   "heat_today": 1473.3,
+   "heat_trend": [
+    2154.6,
+    2152.8,
+    1944.0,
+    1823.4,
+    1872.9,
+    1594.8,
+    1473.3
+   ]
+  },
+  {
+   "slug": "codex-claude-interop",
+   "title": "OpenAI Codex ↔ Claude Code 互操作",
+   "status": "ongoing",
+   "domain": "ai",
+   "heat_today": 624.6,
+   "heat_trend": [
+    170.1,
+    873.0,
+    1140.3,
+    993.6,
+    837.0,
+    638.1,
+    624.6
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "Claude and I found a dwarf planet candidate",
+   "note": "hn · 熱度 1228（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50693649"
+  },
+  {
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic ",
+   "note": "hn · 熱度 1146（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50692564"
+  },
+  {
+   "title": "Why I can't sell you a €1 email inbox",
+   "note": "hn · 熱度 992（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50690685"
+  },
+  {
+   "title": "obra/superpowers — An agentic skills framework & software development ",
+   "note": "github · 熱度 743（未歸戶）",
+   "url": "https://github.com/obra/superpowers"
+  },
+  {
+   "title": "mjmirza/app-store-compliance — Avoid common App Store and Google Play ",
+   "note": "github · 熱度 644（未歸戶）",
+   "url": "https://github.com/mjmirza/app-store-compliance"
+  },
+  {
+   "title": "firecrawl/firecrawl — Knowledge infrastructure to make your agents sma",
+   "note": "github · 熱度 590（未歸戶）",
+   "url": "https://github.com/firecrawl/firecrawl"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}
