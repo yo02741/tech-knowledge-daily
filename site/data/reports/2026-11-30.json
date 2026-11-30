@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Google Antigravity ACP using \"custom-agent\" consumes 4x quot",
-   "text": "今日未歸戶最熱討論（hn、熱度 2352），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 2361），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   }
@@ -32,21 +32,21 @@
    {
     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
     "source": "hn",
-    "heat": 2352.0,
+    "heat": 2361.0,
     "url": "https://news.ycombinator.com/item?id=50686688",
     "what": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru..."
    },
    {
     "title": "Google account banned due to Gemini usage?",
     "source": "hn",
-    "heat": 2281.5,
+    "heat": 2292.0,
     "url": "https://news.ycombinator.com/item?id=50687973",
     "what": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned woul"
    },
    {
     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
     "source": "hn",
-    "heat": 1827.0,
+    "heat": 1933.5,
     "url": "https://news.ycombinator.com/item?id=50691466",
     "what": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened "
    }
@@ -98,17 +98,17 @@
  "radar": [
   {
    "title": "Claude and I found a dwarf planet candidate",
-   "note": "hn · 熱度 1228（未歸戶）",
+   "note": "hn · 熱度 1348（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50693649"
   },
   {
    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic ",
-   "note": "hn · 熱度 1146（未歸戶）",
+   "note": "hn · 熱度 1152（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50692564"
   },
   {
    "title": "Why I can't sell you a €1 email inbox",
-   "note": "hn · 熱度 992（未歸戶）",
+   "note": "hn · 熱度 1043（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50690685"
   },
   {
