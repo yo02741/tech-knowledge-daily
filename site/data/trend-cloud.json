@@ -1,48 +1,48 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "window_days": 14,
  "items": [
   {
    "slug": "claude-code-skills-eco",
    "display": "Claude Code skills 生態爆發",
    "label": "Agent Skills",
-   "weight": 27156.6,
+   "weight": 26134.2,
    "status": "ongoing",
    "domain": "ai",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "slug": "claude-code-skills-eco#1",
    "display": "Claude Code skills 生態爆發",
    "label": "caveman",
-   "weight": 19009.6,
+   "weight": 18293.9,
    "status": "ongoing",
    "domain": "ai",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "slug": "codex-claude-interop",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Codex",
-   "weight": 15117.3,
+   "weight": 15733.8,
    "status": "ongoing",
    "domain": "ai",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "slug": "codex-claude-interop#1",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Claude Code",
-   "weight": 10582.1,
+   "weight": 11013.7,
    "status": "ongoing",
    "domain": "ai",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "slug": "fable5-lifecycle",
    "display": "Fable 5 使用期限與遷移策略",
    "label": "Fable 5",
-   "weight": 1153.1,
+   "weight": 1006.5,
    "status": "fading",
    "domain": "ai",
    "last_seen": "2026-11-25"
