@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Initial Assessment of Anthropic's Findings on Lattice Crypto",
-   "text": "今日未歸戶最熱討論（hn、熱度 2880），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 2949），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,20 +44,20 @@
    {
     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
     "source": "hn",
-    "heat": 2880.0,
+    "heat": 2949.0,
     "url": "https://news.ycombinator.com/item?id=50707834",
     "what": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography."
    },
    {
     "title": "CrowdGPT – A Collaboratively Trained AI",
     "source": "hn",
-    "heat": 1987.5,
+    "heat": 2064.0,
     "url": "https://news.ycombinator.com/item?id=50705136"
    },
    {
     "title": "Hetzner Inference API",
     "source": "hn",
-    "heat": 1485.0,
+    "heat": 1645.5,
     "url": "https://news.ycombinator.com/item?id=50712416",
     "what": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token."
    }
@@ -142,13 +142,8 @@
  "tracking": [],
  "radar": [
   {
-   "title": "A Visual Guide to Agent Harnesses",
-   "note": "hn · 熱度 1332（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50702171"
-  },
-  {
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-   "note": "hn · 熱度 1065（未歸戶）",
+   "note": "hn · 熱度 1076（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50703563"
   },
   {
@@ -158,8 +153,13 @@
   },
   {
    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "note": "hn · 熱度 868（未歸戶）",
+   "note": "hn · 熱度 882（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50707490"
+  },
+  {
+   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+   "note": "hn · 熱度 876（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50707866"
   },
   {
    "title": "firecrawl/firecrawl — Firecrawl is the knowledge infrastructure to mak",
