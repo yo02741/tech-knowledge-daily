@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Don't Trust People Who Talk Like This",
-   "text": "今日未歸戶最熱討論（hn、熱度 2078），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 2138），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   }
@@ -30,18 +30,18 @@
  "fresh": {
   "ai": [
    {
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "source": "hn",
+    "heat": 1447.5,
+    "url": "https://news.ycombinator.com/item?id=50735572",
+    "what": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!"
+   },
+   {
     "title": "obra/superpowers",
     "source": "github",
     "heat": 877.5,
     "url": "https://github.com/obra/superpowers",
     "what": "An agentic skills framework & software development methodology that wor"
-   },
-   {
-    "title": "Anthropic and OpenAI should release their secret internal models",
-    "source": "hn",
-    "heat": 823.5,
-    "url": "https://news.ycombinator.com/item?id=50735572",
-    "what": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!"
    },
    {
     "title": "firecrawl/firecrawl",
@@ -55,14 +55,14 @@
    {
     "title": "Don't Trust People Who Talk Like This",
     "source": "hn",
-    "heat": 2078.0,
+    "heat": 2138.0,
     "url": "https://news.ycombinator.com/item?id=50728302",
     "what": "The beginning of wisdom is calling things by their right names."
    },
    {
     "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
     "source": "hn",
-    "heat": 1216.0,
+    "heat": 1226.0,
     "url": "https://news.ycombinator.com/item?id=50726701"
    }
   ],
@@ -111,18 +111,13 @@
  ],
  "radar": [
   {
-   "title": "Warren Buffett has died",
-   "note": "hn · 熱度 2481（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50722317"
-  },
-  {
    "title": "NSA advises immediate transition to post-quantum cryptography",
-   "note": "hn · 熱度 1676（未歸戶）",
+   "note": "hn · 熱度 1850（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50730738"
   },
   {
    "title": "Objections to \"AI\"",
-   "note": "hn · 熱度 788（未歸戶）",
+   "note": "hn · 熱度 800（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50729515"
   },
   {
@@ -131,9 +126,14 @@
    "url": "https://github.com/zhouxiaoka/autoclip"
   },
   {
-   "title": "mvanhorn/last30days-skill — AI agent skill that researches any topic a",
+   "title": "mvanhorn/last30days-skill — The #1 agentic social search engine. AI ag",
    "note": "github · 熱度 622（未歸戶）",
    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+   "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+   "note": "hn · 熱度 596（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50730556"
   },
   {
    "title": "HKUDS/CLI-Anything — \"CLI-Anything: Making ALL Software Agent-Native\" ",
