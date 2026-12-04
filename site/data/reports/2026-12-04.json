@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-04",
+ "weekday": "五",
+ "generated": "template",
+ "tech_intro": {
+  "id": "fe-css-grid",
+  "domain": "frontend",
+  "term": "CSS Grid vs Flexbox",
+  "tagline": "二維排版用 Grid，一維排列用 Flex",
+  "intro": [
+   "Flexbox 擅長「一排東西怎麼分配空間」（導覽列、卡片列），Grid 擅長「整個版面的行列結構」（雜誌版型、儀表板）。",
+   "實務上兩者混用：Grid 切大版面、Flex 排版面內的小元件。糾結選哪個時，問自己：我在排「一條線」還是「一張網」？"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "CSS-Tricks：A Complete Guide to Grid",
+    "url": "https://css-tricks.com/snippets/css/complete-guide-grid/"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] MiniMax-M4, an open-weight, natively multimodal Mixture-of-E",
+   "text": "今日未歸戶最熱討論（hn、熱度 1422），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "source": "hn",
+    "heat": 1422.0,
+    "url": "https://news.ycombinator.com/item?id=50747624",
+    "what": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub."
+   },
+   {
+    "title": "Agent harnesses need their eBPF",
+    "source": "hn",
+    "heat": 973.5,
+    "url": "https://news.ycombinator.com/item?id=50740535",
+    "what": "We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads."
+   },
+   {
+    "title": "firecrawl/firecrawl",
+    "source": "github",
+    "heat": 869.4,
+    "url": "https://github.com/firecrawl/firecrawl",
+    "what": "Firecrawl is the knowledge infrastructure to make your agents smarte"
+   }
+  ],
+  "software": [],
+  "devops": [
+   {
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "source": "hn",
+    "heat": 957.0,
+    "url": "https://news.ycombinator.com/item?id=50744609",
+    "what": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quant"
+   }
+  ],
+  "uiux": []
+ },
+ "sections": {
+  "ai": [],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [
+  {
+   "slug": "claude-code-skills-eco",
+   "title": "Claude Code skills 生態爆發",
+   "status": "ongoing",
+   "domain": "ai",
+   "heat_today": 1854.9,
+   "heat_trend": [
+    1823.4,
+    1872.9,
+    1594.8,
+    1473.3,
+    1977.3,
+    1927.8,
+    1854.9
+   ]
+  },
+  {
+   "slug": "codex-claude-interop",
+   "title": "OpenAI Codex ↔ Claude Code 互操作",
+   "status": "ongoing",
+   "domain": "ai",
+   "heat_today": 816.3,
+   "heat_trend": [
+    993.6,
+    837.0,
+    638.1,
+    624.6,
+    946.8,
+    873.9,
+    816.3
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "I wish we’d stop talking about how we’re going to cure cancer",
+   "note": "hn · 熱度 1627（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50744748"
+  },
+  {
+   "title": "Prelude 9B open European model",
+   "note": "hn · 熱度 907（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50749376"
+  },
+  {
+   "title": "obra/superpowers — An agentic skills framework & software development ",
+   "note": "github · 熱度 814（未歸戶）",
+   "url": "https://github.com/obra/superpowers"
+  },
+  {
+   "title": "Transferring Human Thoughts into Qwen",
+   "note": "hn · 熱度 800（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50745210"
+  },
+  {
+   "title": "zhouxiaoka/autoclip — AutoClip｜The open-source OpusClip alternative — ",
+   "note": "github · 熱度 625（未歸戶）",
+   "url": "https://github.com/zhouxiaoka/autoclip"
+  },
+  {
+   "title": "mvanhorn/last30days-skill — The #1 agentic social search engine. AI ag",
+   "note": "github · 熱度 620（未歸戶）",
+   "url": "https://github.com/mvanhorn/last30days-skill"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}
