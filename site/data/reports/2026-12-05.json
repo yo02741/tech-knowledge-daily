@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] My OpenAI Dot made a discovery without me asking",
-   "text": "今日未歸戶最熱討論（hn、熱度 1858），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 2085），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,20 +44,20 @@
    {
     "title": "My OpenAI Dot made a discovery without me asking",
     "source": "hn",
-    "heat": 1858.5,
+    "heat": 2085.0,
     "url": "https://news.ycombinator.com/item?id=50768834"
    },
    {
     "title": "Claude still falls for old jailbreak exploits",
     "source": "hn",
-    "heat": 1350.0,
+    "heat": 1386.0,
     "url": "https://news.ycombinator.com/item?id=50764475",
     "what": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot"
    },
    {
     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
     "source": "hn",
-    "heat": 999.0,
+    "heat": 1005.0,
     "url": "https://news.ycombinator.com/item?id=50760716",
     "what": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO"
    }
@@ -156,17 +156,17 @@
  "radar": [
   {
    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "note": "hn · 熱度 1172（未歸戶）",
+   "note": "hn · 熱度 1192（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50762585"
   },
   {
    "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddi",
-   "note": "hn · 熱度 819（未歸戶）",
+   "note": "hn · 熱度 824（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50759957"
   },
   {
    "title": "Richest 0.01% of Americans now hold more than in 1929",
-   "note": "hn · 熱度 782（未歸戶）",
+   "note": "hn · 熱度 784（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50761388"
   },
   {
