@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-05",
+ "weekday": "六",
+ "generated": "template",
+ "tech_intro": {
+  "id": "be-acid",
+  "domain": "backend",
+  "term": "交易與 ACID",
+  "tagline": "轉帳扣了錢卻沒入帳？交易就是防這個",
+  "intro": [
+   "ACID＝原子性（全做或全不做）、一致性（規則不被破壞）、隔離性（並行交易互不干擾）、持久性（提交了就不會消失）。關聯式資料庫的核心賣點。",
+   "隔離性有等級之分（Read Committed、Repeatable Read、Serializable），等級越高越安全也越慢——很多詭異的並發 bug 都源自對預設隔離等級的誤解。"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "PostgreSQL：Transaction Isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] My OpenAI Dot made a discovery without me asking",
+   "text": "今日未歸戶最熱討論（hn、熱度 1858），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  },
+  {
+   "title": "[AI] OpenAI Codex ↔ Claude Code 互操作",
+   "text": "熱度 2248（上升），共 3 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-1"
+  },
+  {
+   "title": "[AI] Claude Code skills 生態爆發",
+   "text": "熱度 129（退燒），共 1 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-2"
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "source": "hn",
+    "heat": 1858.5,
+    "url": "https://news.ycombinator.com/item?id=50768834"
+   },
+   {
+    "title": "Claude still falls for old jailbreak exploits",
+    "source": "hn",
+    "heat": 1350.0,
+    "url": "https://news.ycombinator.com/item?id=50764475",
+    "what": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot"
+   },
+   {
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "source": "hn",
+    "heat": 999.0,
+    "url": "https://news.ycombinator.com/item?id=50760716",
+    "what": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPO"
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": [
+   {
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "source": "github",
+    "heat": 183.3,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "what": "An AI skill that provides design intelligence for b"
+   }
+  ]
+ },
+ "sections": {
+  "ai": [
+   {
+    "id": "ai-1",
+    "slug": "codex-claude-interop",
+    "title": "OpenAI Codex ↔ Claude Code 互操作",
+    "status": "rising",
+    "heat_today": 2248.2,
+    "heat_trend": [
+     837.0,
+     638.1,
+     624.6,
+     946.8,
+     873.9,
+     816.3,
+     2248.2
+    ],
+    "what": "當日 3 則相關討論：「stablyai/orca — Orca lets you run a fleet of bots with your 」；「flyhero/antumi — 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。|」；「deepcoldy/botmux — Bridge Feishu/Lark to AI coding CLIs — Cl」。",
+    "sources": [
+     {
+      "label": "github：stablyai/orca — Orca lets you run a fleet ",
+      "url": "https://github.com/stablyai/orca"
+     },
+     {
+      "label": "github：flyhero/antumi — 多Agent工作台，额度看得见、用完不断档、多个A",
+      "url": "https://github.com/flyhero/antumi"
+     },
+     {
+      "label": "github：deepcoldy/botmux — Bridge Feishu/Lark to A",
+      "url": "https://github.com/deepcoldy/botmux"
+     }
+    ]
+   },
+   {
+    "id": "ai-2",
+    "slug": "claude-code-skills-eco",
+    "title": "Claude Code skills 生態爆發",
+    "status": "fading",
+    "heat_today": 128.7,
+    "heat_trend": [
+     1872.9,
+     1594.8,
+     1473.3,
+     1977.3,
+     1927.8,
+     1854.9,
+     128.7
+    ],
+    "what": "當日 1 則相關討論：「Shubhamsaboo/awesome-llm-apps — 100+ AI Agents, Agent Skills」。",
+    "sources": [
+     {
+      "label": "github：Shubhamsaboo/awesome-llm-apps — 100+ AI Ag",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+     }
+    ]
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [
+  {
+   "slug": "design-ai-prototyping",
+   "title": "設計稿 → AI 原型工作流（Figma × Claude）",
+   "status": "ongoing",
+   "domain": "uiux",
+   "heat_today": 2.1,
+   "heat_trend": [
+    0,
+    130.0,
+    0,
+    0,
+    0,
+    0,
+    2.1
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "note": "hn · 熱度 1172（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50762585"
+  },
+  {
+   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddi",
+   "note": "hn · 熱度 819（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50759957"
+  },
+  {
+   "title": "Richest 0.01% of Americans now hold more than in 1929",
+   "note": "hn · 熱度 782（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50761388"
+  },
+  {
+   "title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agent",
+   "note": "github · 熱度 625（未歸戶）",
+   "url": "https://github.com/mattpocock/skills"
+  },
+  {
+   "title": "ethanplusai/sellbird — Sellbird (formerly Harvey): the open-source out",
+   "note": "github · 熱度 262（未歸戶）",
+   "url": "https://github.com/ethanplusai/sellbird"
+  },
+  {
+   "title": "cursor/plugins — Cursor plugin specification and official plugins",
+   "note": "github · 熱度 251（未歸戶）",
+   "url": "https://github.com/cursor/plugins"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}
