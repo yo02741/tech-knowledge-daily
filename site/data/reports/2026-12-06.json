@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Joint statement from Anthropic and OpenAI on recent advances",
-   "text": "今日未歸戶最熱討論（hn、熱度 4294），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 4376），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,9 +44,16 @@
    {
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "source": "hn",
-    "heat": 4294.5,
+    "heat": 4375.5,
     "url": "https://news.ycombinator.com/item?id=50775641",
     "what": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+   },
+   {
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "source": "hn",
+    "heat": 1443.0,
+    "url": "https://news.ycombinator.com/item?id=50774578",
+    "what": "Vibe (formerly Le Chat) is Mistral"
    },
    {
     "title": "VoltAgent/awesome-design-md",
@@ -54,13 +61,6 @@
     "heat": 1440.0,
     "url": "https://github.com/VoltAgent/awesome-design-md",
     "what": "A collection of DESIGN.md files analysis by popular brand de"
-   },
-   {
-    "title": "Anthropic is not living up to its ideals",
-    "source": "hn",
-    "heat": 1374.0,
-    "url": "https://news.ycombinator.com/item?id=50777628",
-    "what": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…"
    }
   ],
   "software": [],
@@ -156,14 +156,19 @@
  ],
  "radar": [
   {
+   "title": "Anthropic is not living up to its ideals",
+   "note": "hn · 熱度 1406（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50777628"
+  },
+  {
    "title": "Your Attention Costs $100k",
-   "note": "hn · 熱度 1369（未歸戶）",
+   "note": "hn · 熱度 1382（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50772169"
   },
   {
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "note": "hn · 熱度 1352（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50774578"
+   "title": "The bitter lesson for agent memory",
+   "note": "hn · 熱度 1092（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50779419"
   },
   {
    "title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agent",
@@ -171,13 +176,8 @@
    "url": "https://github.com/mattpocock/skills"
   },
   {
-   "title": "The bitter lesson for agent memory",
-   "note": "hn · 熱度 954（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50779419"
-  },
-  {
    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "note": "hn · 熱度 749（未歸戶）",
+   "note": "hn · 熱度 753（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50772977"
   },
   {
