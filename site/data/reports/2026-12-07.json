@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-07",
+ "weekday": "一",
+ "generated": "template",
+ "tech_intro": {
+  "id": "do-reverse-proxy",
+  "domain": "devops",
+  "term": "反向代理（Reverse Proxy）",
+  "tagline": "站在你的服務前面接客的門面",
+  "intro": [
+   "使用者以為在跟你的網站說話，其實先經過 Nginx/Caddy 這類反向代理：它負責 TLS 終結、負載均衡、快取、壓縮、限流，後端服務只管業務邏輯。",
+   "「正向代理幫客戶端隱藏身分、反向代理幫伺服器分擔門面」——方向是以誰被代理來分的。"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "Cloudflare：What is a reverse proxy",
+    "url": "https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] LLM UI smells and how to avoid them",
+   "text": "今日未歸戶最熱討論（hn、熱度 3254），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  },
+  {
+   "title": "[AI] OpenAI Codex ↔ Claude Code 互操作",
+   "text": "熱度 949（持續），共 3 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-1"
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "LLM UI smells and how to avoid them",
+    "source": "hn",
+    "heat": 3253.5,
+    "url": "https://news.ycombinator.com/item?id=50783703",
+    "what": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets."
+   },
+   {
+    "title": "RinDig/icm-architect",
+    "source": "github",
+    "heat": 2450.7,
+    "url": "https://github.com/RinDig/icm-architect",
+    "what": "Agent skill: design any process, idea, or problem into an ICM works"
+   },
+   {
+    "title": "The bitter lesson for agent memory",
+    "source": "hn",
+    "heat": 2122.5,
+    "url": "https://news.ycombinator.com/item?id=50779419",
+    "what": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence."
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "sections": {
+  "ai": [
+   {
+    "id": "ai-1",
+    "slug": "codex-claude-interop",
+    "title": "OpenAI Codex ↔ Claude Code 互操作",
+    "status": "ongoing",
+    "heat_today": 948.6,
+    "heat_trend": [
+     624.6,
+     946.8,
+     873.9,
+     816.3,
+     2248.2,
+     2325.6,
+     948.6
+    ],
+    "what": "當日 3 則相關討論：「Alishahryar1/free-claude-code — Use Claude Code, Codex, Anti」；「cheaper-inference/OmniRoute — ~11.8B free tokens a month. 42」；「krillinai/OpenCreator — Formerly KrillinAI, VideoTranslation」。",
+    "sources": [
+     {
+      "label": "github：Alishahryar1/free-claude-code — Use Claude",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+     },
+     {
+      "label": "github：cheaper-inference/OmniRoute — ~11.8B free ",
+      "url": "https://github.com/cheaper-inference/OmniRoute"
+     },
+     {
+      "label": "github：krillinai/OpenCreator — Formerly KrillinAI",
+      "url": "https://github.com/krillinai/OpenCreator"
+     }
+    ]
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [
+  {
+   "slug": "design-ai-prototyping",
+   "title": "設計稿 → AI 原型工作流（Figma × Claude）",
+   "status": "ongoing",
+   "domain": "uiux",
+   "heat_today": 48.0,
+   "heat_trend": [
+    0,
+    0,
+    0,
+    0,
+    2.1,
+    4.2,
+    48.0
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "note": "hn · 熱度 1330（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50784182"
+  },
+  {
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "note": "hn · 熱度 1282（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50788769"
+  },
+  {
+   "title": "Niko1221/Strata — Big AI models on any consumer hardware: one-click in",
+   "note": "github · 熱度 1053（未歸戶）",
+   "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+   "title": "Making open-source models reliable research assistants for mathematici",
+   "note": "hn · 熱度 1052（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50784883"
+  },
+  {
+   "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise ",
+   "note": "hn · 熱度 861（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50788570"
+  },
+  {
+   "title": "Infisical/infisical — Infisical is the open-source platform for securi",
+   "note": "github · 熱度 632（未歸戶）",
+   "url": "https://github.com/Infisical/infisical"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}
