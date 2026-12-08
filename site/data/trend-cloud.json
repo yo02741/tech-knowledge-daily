@@ -1,42 +1,42 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "window_days": 14,
  "items": [
   {
    "slug": "claude-code-skills-eco",
    "display": "Claude Code skills 生態爆發",
    "label": "Agent Skills",
-   "weight": 19282.5,
+   "weight": 17138.7,
    "status": "fading",
    "domain": "ai",
-   "last_seen": "2026-12-06"
-  },
-  {
-   "slug": "claude-code-skills-eco#1",
-   "display": "Claude Code skills 生態爆發",
-   "label": "caveman",
-   "weight": 13497.8,
-   "status": "fading",
-   "domain": "ai",
-   "last_seen": "2026-12-06"
+   "last_seen": "2026-12-08"
   },
   {
    "slug": "codex-claude-interop",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Codex",
-   "weight": 13436.1,
-   "status": "ongoing",
+   "weight": 13490.1,
+   "status": "fading",
    "domain": "ai",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
+  },
+  {
+   "slug": "claude-code-skills-eco#1",
+   "display": "Claude Code skills 生態爆發",
+   "label": "caveman",
+   "weight": 11997.1,
+   "status": "fading",
+   "domain": "ai",
+   "last_seen": "2026-12-08"
   },
   {
    "slug": "codex-claude-interop#1",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Claude Code",
-   "weight": 9405.3,
-   "status": "ongoing",
+   "weight": 9443.1,
+   "status": "fading",
    "domain": "ai",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   {
    "slug": "fable5-lifecycle",
@@ -52,7 +52,7 @@
    "display": "設計稿 → AI 原型工作流（Figma × Claude）",
    "label": "Figma",
    "weight": 184.3,
-   "status": "ongoing",
+   "status": "fading",
    "domain": "uiux",
    "last_seen": "2026-12-07"
   },
@@ -61,7 +61,7 @@
    "display": "設計稿 → AI 原型工作流（Figma × Claude）",
    "label": "AI Prototyping",
    "weight": 129.0,
-   "status": "ongoing",
+   "status": "fading",
    "domain": "uiux",
    "last_seen": "2026-12-07"
   }
