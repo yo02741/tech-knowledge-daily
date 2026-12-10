@@ -34,7 +34,7 @@
   },
   {
    "title": "[AI] Claude Code skills 生態爆發",
-   "text": "熱度 345（上升），共 4 則討論；重點連結見對應段落。",
+   "text": "熱度 318（上升），共 4 則討論；重點連結見對應段落。",
    "deadline": null,
    "topic_ref": "ai-2"
   }
@@ -58,7 +58,7 @@
    {
     "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
     "source": "hn",
-    "heat": 1525.5,
+    "heat": 1539.0,
     "url": "https://news.ycombinator.com/item?id=50826435",
     "what": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level."
    }
@@ -68,9 +68,16 @@
    {
     "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
     "source": "hn",
-    "heat": 1364.0,
+    "heat": 1384.5,
     "url": "https://news.ycombinator.com/item?id=50826766",
     "what": "Music publishers Universal, Concord, and ABKCO updated their lawsuit against Anthropic, citing Amodei's written admissions and those of co-founder Benjamin Mann about approving the torrenting plan. They found 714 copyrig"
+   },
+   {
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "source": "hn",
+    "heat": 860.5,
+    "url": "https://news.ycombinator.com/item?id=50836021",
+    "what": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Be"
    }
   ],
   "uiux": []
@@ -117,7 +124,7 @@
     "slug": "claude-code-skills-eco",
     "title": "Claude Code skills 生態爆發",
     "status": "rising",
-    "heat_today": 344.7,
+    "heat_today": 317.7,
     "heat_trend": [
      1854.9,
      128.7,
@@ -125,7 +132,7 @@
      0,
      10.8,
      136.8,
-     344.7
+     317.7
     ],
     "what": "當日 4 則相關討論：「Imbad0202/academic-research-skills — Academic Research Skill」；「Shubhamsaboo/awesome-llm-apps — 100+ AI Agents, Agent Skills」；「majidmanzarpour/threejs-game-skills — Agent skills for build」。",
     "sources": [
@@ -155,24 +162,19 @@
  "tracking": [],
  "radar": [
   {
-   "title": "The internet needs new locks. Don't let NSA pick them",
-   "note": "hn · 熱度 1452（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50826306"
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "note": "hn · 熱度 1792（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50837118"
   },
   {
-   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-   "note": "hn · 熱度 1287（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50837118"
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "note": "hn · 熱度 1476（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50826306"
   },
   {
    "title": "XiaomingX/ai-money-maker-handbook — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益",
    "note": "github · 熱度 1074（未歸戶）",
    "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
-  },
-  {
-   "title": "Anthropic tries to block Claude from being used to crack security syst",
-   "note": "hn · 熱度 998（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50825328"
   },
   {
    "title": "PurpleDoubleD/locally-uncensored — The all-in-one local AI studio for ",
@@ -181,8 +183,13 @@
   },
   {
    "title": "After Oakland installed classroom air purifiers, kids missed less scho",
-   "note": "hn · 熱度 836（未歸戶）",
+   "note": "hn · 熱度 858（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50828982"
+  },
+  {
+   "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
+   "note": "github · 熱度 819（未歸戶）",
+   "url": "https://github.com/BitterSecurity/Decepticon"
   }
  ],
  "data_quality": [
