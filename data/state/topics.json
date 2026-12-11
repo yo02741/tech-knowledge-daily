@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-10",
+ "last_run": "2026-12-11",
  "topics": {
   "codex-claude-interop": {
    "display": "OpenAI Codex ↔ Claude Code 互操作",
@@ -8,13 +8,8 @@
    ],
    "domain": "ai",
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "history": [
-    {
-     "date": "2026-11-10",
-     "heat": 0,
-     "mentions": 0
-    },
     {
      "date": "2026-11-11",
      "heat": 0,
@@ -159,6 +154,11 @@
      "date": "2026-12-10",
      "heat": 5695.2,
      "mentions": 8
+    },
+    {
+     "date": "2026-12-11",
+     "heat": 4895.1,
+     "mentions": 5
     }
    ],
    "status": "rising",
@@ -179,13 +179,8 @@
    ],
    "domain": "ai",
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "history": [
-    {
-     "date": "2026-11-10",
-     "heat": 934.2,
-     "mentions": 1
-    },
     {
      "date": "2026-11-11",
      "heat": 1724.4,
@@ -330,6 +325,11 @@
      "date": "2026-12-10",
      "heat": 317.7,
      "mentions": 4
+    },
+    {
+     "date": "2026-12-11",
+     "heat": 302.4,
+     "mentions": 3
     }
    ],
    "status": "rising",
@@ -350,11 +350,6 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-07",
    "history": [
-    {
-     "date": "2026-11-01",
-     "heat": 0,
-     "mentions": 0
-    },
     {
      "date": "2026-11-02",
      "heat": 0,
@@ -497,6 +492,11 @@
     },
     {
      "date": "2026-12-10",
+     "heat": 0,
+     "mentions": 0
+    },
+    {
+     "date": "2026-12-11",
      "heat": 0,
      "mentions": 0
     }
