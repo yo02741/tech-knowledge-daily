@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] GPT-6.3 Astra",
-   "text": "今日未歸戶最熱討論（hn、熱度 6045），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 6141），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -38,21 +38,21 @@
    {
     "title": "GPT-6.3 Astra",
     "source": "hn",
-    "heat": 6045.0,
+    "heat": 6141.0,
     "url": "https://news.ycombinator.com/item?id=50857431",
     "what": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
    },
    {
     "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
     "source": "hn",
-    "heat": 1920.0,
+    "heat": 1930.5,
     "url": "https://news.ycombinator.com/item?id=50855390",
     "what": "Claude suspected I was removing DRM from my Kindle books (which I own), so it peeked into my Downloads folder (without my permission) and then shut itself down."
    },
    {
     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
     "source": "hn",
-    "heat": 1695.0,
+    "heat": 1716.0,
     "url": "https://news.ycombinator.com/item?id=50859326",
     "what": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index"
    }
@@ -138,19 +138,19 @@
    "url": "https://github.com/hindsightai/hindsight"
   },
   {
-   "title": "Stop the STOP CSAM Act",
-   "note": "hn · 熱度 914（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50854703"
-  },
-  {
    "title": "langbot-app/LangBot — AI agents that work in your chats - 让 AI 在对话里干活 ",
    "note": "github · 熱度 833（未歸戶）",
    "url": "https://github.com/langbot-app/LangBot"
   },
   {
    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly",
-   "note": "hn · 熱度 793（未歸戶）",
+   "note": "hn · 熱度 798（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50856761"
+  },
+  {
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement le",
+   "note": "hn · 熱度 706（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50855968"
   }
  ],
  "data_quality": [
