@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-11",
+ "last_run": "2026-12-12",
  "topics": {
   "codex-claude-interop": {
    "display": "OpenAI Codex ↔ Claude Code 互操作",
@@ -8,13 +8,8 @@
    ],
    "domain": "ai",
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "history": [
-    {
-     "date": "2026-11-11",
-     "heat": 0,
-     "mentions": 0
-    },
     {
      "date": "2026-11-12",
      "heat": 619.2,
@@ -159,9 +154,14 @@
      "date": "2026-12-11",
      "heat": 4895.1,
      "mentions": 5
+    },
+    {
+     "date": "2026-12-12",
+     "heat": 1705.5,
+     "mentions": 7
     }
    ],
-   "status": "rising",
+   "status": "fading",
    "note": "openai/codex-plugin-cc 官方外掛讓 Claude Code 委派 Codex",
    "terms": [
     "Codex",
@@ -179,13 +179,8 @@
    ],
    "domain": "ai",
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "history": [
-    {
-     "date": "2026-11-11",
-     "heat": 1724.4,
-     "mentions": 3
-    },
     {
      "date": "2026-11-12",
      "heat": 945.9,
@@ -330,9 +325,14 @@
      "date": "2026-12-11",
      "heat": 302.4,
      "mentions": 3
+    },
+    {
+     "date": "2026-12-12",
+     "heat": 236.7,
+     "mentions": 3
     }
    ],
-   "status": "rising",
+   "status": "ongoing",
    "note": "",
    "terms": [
     "Agent Skills",
@@ -350,11 +350,6 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-07",
    "history": [
-    {
-     "date": "2026-11-02",
-     "heat": 0,
-     "mentions": 0
-    },
     {
      "date": "2026-11-03",
      "heat": 0,
@@ -497,6 +492,11 @@
     },
     {
      "date": "2026-12-11",
+     "heat": 0,
+     "mentions": 0
+    },
+    {
+     "date": "2026-12-12",
      "heat": 0,
      "mentions": 0
     }
