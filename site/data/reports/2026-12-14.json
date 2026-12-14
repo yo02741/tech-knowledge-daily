@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] DeepSeek-v4.1-Flash-1214",
-   "text": "今日未歸戶最熱討論（hn、熱度 2284），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 3423），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,15 +44,8 @@
    {
     "title": "DeepSeek-v4.1-Flash-1214",
     "source": "hn",
-    "heat": 2284.5,
+    "heat": 3423.0,
     "url": "https://news.ycombinator.com/item?id=50889013"
-   },
-   {
-    "title": "Opus and Sonnet keep breaking written rules in skills",
-    "source": "hn",
-    "heat": 1113.0,
-    "url": "https://news.ycombinator.com/item?id=50872677",
-    "what": "Randal Olson's benchmark shows Superpowers slows frontier coding models and raises cost. Our logs of 3,787 broken rules suggest keeping only scripted checks."
    },
    {
     "title": "koala73/worldmonitor",
@@ -60,6 +53,13 @@
     "heat": 766.8,
     "url": "https://github.com/koala73/worldmonitor",
     "what": "Open-source real-time global intelligence dashboard, REST API, and"
+   },
+   {
+    "title": "NousResearch/hermes-agent",
+    "source": "github",
+    "heat": 608.4,
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "what": "The agent that grows with you"
    }
   ],
   "software": [
@@ -76,7 +76,7 @@
    {
     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
     "source": "hn",
-    "heat": 782.0,
+    "heat": 796.5,
     "url": "https://news.ycombinator.com/item?id=50880229"
    }
   ]
@@ -153,29 +153,29 @@
  "tracking": [],
  "radar": [
   {
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open sourc",
+   "note": "hn · 熱度 1148（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50888574"
+  },
+  {
    "title": "twobirdsfly/Hentai-Park — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播",
    "note": "github · 熱度 1016（未歸戶）",
    "url": "https://github.com/twobirdsfly/Hentai-Park"
   },
   {
    "title": "Ask HN: What are you working on? (December 2026)",
-   "note": "hn · 熱度 906（未歸戶）",
+   "note": "hn · 熱度 941（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50880426"
   },
   {
    "title": "Young viewers are losing interest in AI-made content",
-   "note": "hn · 熱度 886（未歸戶）",
+   "note": "hn · 熱度 911（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50883914"
   },
   {
-   "title": "GitHub Sponsors is still not paying thousands of dollars to open sourc",
-   "note": "hn · 熱度 817（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50888574"
-  },
-  {
-   "title": "NousResearch/hermes-agent — The agent that grows with you",
-   "note": "github · 熱度 608（未歸戶）",
-   "url": "https://github.com/NousResearch/hermes-agent"
+   "title": "I’m leaving Canonical and planning to support open source software in ",
+   "note": "hn · 熱度 654（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50882876"
   },
   {
    "title": "AlexsJones/llmfit — Hundreds of models & providers. One command to fin",
