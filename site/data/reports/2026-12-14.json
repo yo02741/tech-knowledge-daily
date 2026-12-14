@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-14",
+ "weekday": "一",
+ "generated": "template",
+ "tech_intro": {
+  "id": "fe-hmr",
+  "domain": "frontend",
+  "term": "HMR（熱模組替換）",
+  "tagline": "改一行 code，畫面即時更新且狀態不丟",
+  "intro": [
+   "開發時存檔後不重新整理頁面，只把改動的模組換掉——表單填到一半、彈窗開著，改完樣式回來狀態都還在。",
+   "Vite 讓 HMR 快到幾乎無感（原生 ESM 按需編譯），這是它取代 webpack 成為新專案預設的最大原因之一。"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "Vite：HMR API",
+    "url": "https://vitejs.dev/guide/api-hmr"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] DeepSeek-v4.1-Flash-1214",
+   "text": "今日未歸戶最熱討論（hn、熱度 2284），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  },
+  {
+   "title": "[AI] OpenAI Codex ↔ Claude Code 互操作",
+   "text": "熱度 4654（持續），共 5 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-1"
+  },
+  {
+   "title": "[AI] Claude Code skills 生態爆發",
+   "text": "熱度 394（上升），共 2 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-2"
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "source": "hn",
+    "heat": 2284.5,
+    "url": "https://news.ycombinator.com/item?id=50889013"
+   },
+   {
+    "title": "Opus and Sonnet keep breaking written rules in skills",
+    "source": "hn",
+    "heat": 1113.0,
+    "url": "https://news.ycombinator.com/item?id=50872677",
+    "what": "Randal Olson's benchmark shows Superpowers slows frontier coding models and raises cost. Our logs of 3,787 broken rules suggest keeping only scripted checks."
+   },
+   {
+    "title": "koala73/worldmonitor",
+    "source": "github",
+    "heat": 766.8,
+    "url": "https://github.com/koala73/worldmonitor",
+    "what": "Open-source real-time global intelligence dashboard, REST API, and"
+   }
+  ],
+  "software": [
+   {
+    "title": "KeygraphHQ/shannon",
+    "source": "github",
+    "heat": 403.2,
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "what": "Shannon is an AI pentester for web applications and APIs. It analyzes"
+   }
+  ],
+  "devops": [],
+  "uiux": [
+   {
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "source": "hn",
+    "heat": 782.0,
+    "url": "https://news.ycombinator.com/item?id=50880229"
+   }
+  ]
+ },
+ "sections": {
+  "ai": [
+   {
+    "id": "ai-1",
+    "slug": "codex-claude-interop",
+    "title": "OpenAI Codex ↔ Claude Code 互操作",
+    "status": "ongoing",
+    "heat_today": 4653.9,
+    "heat_trend": [
+     224.1,
+     3697.2,
+     5695.2,
+     4895.1,
+     1705.5,
+     3011.4,
+     4653.9
+    ],
+    "what": "當日 5 則相關討論：「heygen-com/hyperframes — Open-source AI video editor: edit y」；「mksglu/context-mode — Free, local plugin that keeps tool out」；「Alishahryar1/free-claude-code — Use Claude Code, Codex, Anti」。",
+    "sources": [
+     {
+      "label": "github：heygen-com/hyperframes — Open-source AI vi",
+      "url": "https://github.com/heygen-com/hyperframes"
+     },
+     {
+      "label": "github：mksglu/context-mode — Free, local plugin t",
+      "url": "https://github.com/mksglu/context-mode"
+     },
+     {
+      "label": "github：Alishahryar1/free-claude-code — Use Claude",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+     },
+     {
+      "label": "github：arjun988/blender-skills — 94 specialist Bl",
+      "url": "https://github.com/arjun988/blender-skills"
+     }
+    ]
+   },
+   {
+    "id": "ai-2",
+    "slug": "claude-code-skills-eco",
+    "title": "Claude Code skills 生態爆發",
+    "status": "rising",
+    "heat_today": 394.2,
+    "heat_trend": [
+     10.8,
+     136.8,
+     317.7,
+     302.4,
+     236.7,
+     208.8,
+     394.2
+    ],
+    "what": "當日 2 則相關討論：「Shubhamsaboo/awesome-llm-apps — 100+ AI Agents, Agent Skills」；「Jakeschincariol/youtube-agent-skill — Eleven Claude skills t」。",
+    "sources": [
+     {
+      "label": "github：Shubhamsaboo/awesome-llm-apps — 100+ AI Ag",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+     },
+     {
+      "label": "github：Jakeschincariol/youtube-agent-skill — Elev",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+     }
+    ]
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [],
+ "radar": [
+  {
+   "title": "twobirdsfly/Hentai-Park — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播",
+   "note": "github · 熱度 1016（未歸戶）",
+   "url": "https://github.com/twobirdsfly/Hentai-Park"
+  },
+  {
+   "title": "Ask HN: What are you working on? (December 2026)",
+   "note": "hn · 熱度 906（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50880426"
+  },
+  {
+   "title": "Young viewers are losing interest in AI-made content",
+   "note": "hn · 熱度 886（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50883914"
+  },
+  {
+   "title": "GitHub Sponsors is still not paying thousands of dollars to open sourc",
+   "note": "hn · 熱度 817（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50888574"
+  },
+  {
+   "title": "NousResearch/hermes-agent — The agent that grows with you",
+   "note": "github · 熱度 608（未歸戶）",
+   "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  {
+   "title": "AlexsJones/llmfit — Hundreds of models & providers. One command to fin",
+   "note": "github · 熱度 498（未歸戶）",
+   "url": "https://github.com/AlexsJones/llmfit"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-13",
+ "last_run": "2026-12-14",
  "topics": {
   "codex-claude-interop": {
    "display": "OpenAI Codex ↔ Claude Code 互操作",
@@ -8,13 +8,8 @@
    ],
    "domain": "ai",
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "history": [
-    {
-     "date": "2026-11-13",
-     "heat": 1219.5,
-     "mentions": 3
-    },
     {
      "date": "2026-11-14",
      "heat": 1834.2,
@@ -159,6 +154,11 @@
      "date": "2026-12-13",
      "heat": 3011.4,
      "mentions": 5
+    },
+    {
+     "date": "2026-12-14",
+     "heat": 4653.9,
+     "mentions": 5
     }
    ],
    "status": "ongoing",
@@ -179,13 +179,8 @@
    ],
    "domain": "ai",
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "history": [
-    {
-     "date": "2026-11-13",
-     "heat": 158.3,
-     "mentions": 4
-    },
     {
      "date": "2026-11-14",
      "heat": 73.8,
@@ -330,9 +325,14 @@
      "date": "2026-12-13",
      "heat": 208.8,
      "mentions": 1
+    },
+    {
+     "date": "2026-12-14",
+     "heat": 394.2,
+     "mentions": 2
     }
    ],
-   "status": "ongoing",
+   "status": "rising",
    "note": "",
    "terms": [
     "Agent Skills",
