@@ -1,30 +1,30 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "window_days": 14,
  "items": [
   {
    "slug": "codex-claude-interop",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Codex",
-   "weight": 36421.2,
-   "status": "rising",
+   "weight": 38252.4,
+   "status": "ongoing",
    "domain": "ai",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "slug": "codex-claude-interop#1",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Claude Code",
-   "weight": 25494.8,
-   "status": "rising",
+   "weight": 26776.7,
+   "status": "ongoing",
    "domain": "ai",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "slug": "claude-code-skills-eco",
    "display": "Claude Code skills 生態爆發",
    "label": "Agent Skills",
-   "weight": 5896.8,
+   "weight": 3969.0,
    "status": "fading",
    "domain": "ai",
    "last_seen": "2026-12-14"
@@ -33,7 +33,7 @@
    "slug": "claude-code-skills-eco#1",
    "display": "Claude Code skills 生態爆發",
    "label": "caveman",
-   "weight": 4127.8,
+   "weight": 2778.3,
    "status": "fading",
    "domain": "ai",
    "last_seen": "2026-12-14"

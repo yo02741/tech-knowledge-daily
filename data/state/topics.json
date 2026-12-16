@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15",
+ "last_run": "2026-12-16",
  "topics": {
   "codex-claude-interop": {
    "display": "OpenAI Codex ↔ Claude Code 互操作",
@@ -8,13 +8,8 @@
    ],
    "domain": "ai",
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "history": [
-    {
-     "date": "2026-11-15",
-     "heat": 993.6,
-     "mentions": 5
-    },
     {
      "date": "2026-11-16",
      "heat": 732.6,
@@ -159,9 +154,14 @@
      "date": "2026-12-15",
      "heat": 5326.2,
      "mentions": 5
+    },
+    {
+     "date": "2026-12-16",
+     "heat": 2705.1,
+     "mentions": 3
     }
    ],
-   "status": "rising",
+   "status": "ongoing",
    "note": "openai/codex-plugin-cc 官方外掛讓 Claude Code 委派 Codex",
    "terms": [
     "Codex",
@@ -181,11 +181,6 @@
    "first_seen": "2026-07-06",
    "last_seen": "2026-12-14",
    "history": [
-    {
-     "date": "2026-11-15",
-     "heat": 729.0,
-     "mentions": 3
-    },
     {
      "date": "2026-11-16",
      "heat": 1173.6,
@@ -328,6 +323,11 @@
     },
     {
      "date": "2026-12-15",
+     "heat": 0,
+     "mentions": 0
+    },
+    {
+     "date": "2026-12-16",
      "heat": 0,
      "mentions": 0
     }
