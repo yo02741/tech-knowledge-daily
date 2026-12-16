@@ -6,7 +6,7 @@
    "slug": "codex-claude-interop",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Codex",
-   "weight": 38252.4,
+   "weight": 38255.4,
    "status": "ongoing",
    "domain": "ai",
    "last_seen": "2026-12-16"
@@ -15,7 +15,7 @@
    "slug": "codex-claude-interop#1",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Claude Code",
-   "weight": 26776.7,
+   "weight": 26778.8,
    "status": "ongoing",
    "domain": "ai",
    "last_seen": "2026-12-16"
