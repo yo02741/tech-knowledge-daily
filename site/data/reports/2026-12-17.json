@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] I don't want your goddamn Claude output",
-   "text": "今日未歸戶最熱討論（hn、熱度 5038），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 5334），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   }
@@ -32,13 +32,13 @@
    {
     "title": "I don't want your goddamn Claude output",
     "source": "hn",
-    "heat": 5038.5,
+    "heat": 5334.0,
     "url": "https://news.ycombinator.com/item?id=50927814"
    },
    {
     "title": "Gemini Titanium",
     "source": "hn",
-    "heat": 2487.0,
+    "heat": 2541.0,
     "url": "https://news.ycombinator.com/item?id=50921547",
     "what": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
    },
@@ -89,28 +89,28 @@
  "radar": [
   {
    "title": "The end of Anna's Archive",
-   "note": "hn · 熱度 3140（未歸戶）",
+   "note": "hn · 熱度 3288（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50924202"
   },
   {
    "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "note": "hn · 熱度 1624（未歸戶）",
+   "note": "hn · 熱度 1676（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50920909"
   },
   {
    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies ar",
-   "note": "hn · 熱度 1278（未歸戶）",
+   "note": "hn · 熱度 1492（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50927980"
+  },
+  {
+   "title": "Own Your Phone",
+   "note": "hn · 熱度 1192（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50925154"
   },
   {
    "title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agent",
    "note": "github · 熱度 1182（未歸戶）",
    "url": "https://github.com/mattpocock/skills"
-  },
-  {
-   "title": "Own Your Phone",
-   "note": "hn · 熱度 1089（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50925154"
   },
   {
    "title": "shanraisshan/claude-code-best-practice — from vibe coding to agentic e",
