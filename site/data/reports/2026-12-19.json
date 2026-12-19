@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Gemini Helium",
-   "text": "今日未歸戶最熱討論（hn、熱度 2752），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 2799），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -38,21 +38,21 @@
    {
     "title": "Gemini Helium",
     "source": "hn",
-    "heat": 2752.5,
+    "heat": 2799.0,
     "url": "https://news.ycombinator.com/item?id=50953587",
     "what": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks."
    },
    {
     "title": "Anthropic's Rattle Language",
     "source": "hn",
-    "heat": 2410.5,
+    "heat": 2448.0,
     "url": "https://news.ycombinator.com/item?id=50953345",
     "what": "Contribute to anthropics/rattle development by creating an account on GitHub."
    },
    {
     "title": "GPT‑Live‑1.2 with full-duplex video",
     "source": "hn",
-    "heat": 1558.5,
+    "heat": 1570.5,
     "url": "https://news.ycombinator.com/item?id=50953208",
     "what": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
    }
@@ -119,18 +119,18 @@
  ],
  "radar": [
   {
-   "title": "Long Live Anna's Archive",
-   "note": "hn · 熱度 1344（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50951237"
-  },
-  {
    "title": "Three bugs in Anthropic's verified Rattle parser",
-   "note": "hn · 熱度 1304（未歸戶）",
+   "note": "hn · 熱度 1389（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50958822"
   },
   {
+   "title": "Long Live Anna's Archive",
+   "note": "hn · 熱度 1354（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50951237"
+  },
+  {
    "title": "Anna's Archive Torrent Swarm Triage",
-   "note": "hn · 熱度 1131（未歸戶）",
+   "note": "hn · 熱度 1183（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50955002"
   },
   {
