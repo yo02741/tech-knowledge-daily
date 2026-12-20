@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Anthropic is becoming one of the greatest threats to scienti",
-   "text": "今日未歸戶最熱討論（hn、熱度 7803），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 8000），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -38,20 +38,20 @@
    {
     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
     "source": "hn",
-    "heat": 7803.0,
+    "heat": 7999.5,
     "url": "https://news.ycombinator.com/item?id=50965083"
    },
    {
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "source": "hn",
-    "heat": 5989.5,
+    "heat": 6129.0,
     "url": "https://news.ycombinator.com/item?id=50966598",
     "what": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc"
    },
    {
     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
     "source": "hn",
-    "heat": 4450.5,
+    "heat": 4647.0,
     "url": "https://news.ycombinator.com/item?id=50968353"
    }
   ],
@@ -118,17 +118,17 @@
  "radar": [
   {
    "title": "Don't pay Claude API rates",
-   "note": "hn · 熱度 2244（未歸戶）",
+   "note": "hn · 熱度 2422（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50971112"
   },
   {
    "title": "Former employees say OpenAI and Anthropic prioritized winning over saf",
-   "note": "hn · 熱度 1296（未歸戶）",
+   "note": "hn · 熱度 1302（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50964854"
   },
   {
    "title": "Wix refunded my com domain transfer, locked my account, and now claims",
-   "note": "hn · 熱度 1282（未歸戶）",
+   "note": "hn · 熱度 1292（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50962809"
   },
   {
