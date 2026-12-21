@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Block Anthropic traffic from your websites",
-   "text": "今日未歸戶最熱討論（hn、熱度 5404），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 5510），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,21 +44,21 @@
    {
     "title": "Block Anthropic traffic from your websites",
     "source": "hn",
-    "heat": 5404.5,
+    "heat": 5509.5,
     "url": "https://news.ycombinator.com/item?id=50976255",
     "what": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub."
    },
    {
     "title": "Goodbye, Anthropic",
     "source": "hn",
-    "heat": 3466.5,
+    "heat": 4438.5,
     "url": "https://news.ycombinator.com/item?id=50983207",
     "what": "Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app."
    },
    {
     "title": "I got a live feed of everyone's Gemini chat titles",
     "source": "hn",
-    "heat": 2110.5,
+    "heat": 2277.0,
     "url": "https://news.ycombinator.com/item?id=50980867",
     "what": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account."
    }
@@ -140,18 +140,18 @@
  "radar": [
   {
    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Crypto",
-   "note": "hn · 熱度 1582（未歸戶）",
+   "note": "hn · 熱度 1936（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50983657"
   },
   {
    "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "note": "hn · 熱度 1500（未歸戶）",
+   "note": "hn · 熱度 1706（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50983734"
   },
   {
-   "title": "Mistral 5 Architecture Notes",
-   "note": "hn · 熱度 1282（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=50952276"
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "note": "hn · 熱度 1482（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50984048"
   },
   {
    "title": "Leonxlnx/cinetic — Cinematic launch films and motion design from code,",
