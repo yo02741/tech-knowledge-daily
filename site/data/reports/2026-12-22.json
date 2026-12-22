@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-22",
+ "weekday": "二",
+ "generated": "template",
+ "tech_intro": {
+  "id": "do-cron",
+  "domain": "devops",
+  "term": "Cron 與排程任務",
+  "tagline": "五個星號的古老咒語，至今仍統治著自動化",
+  "intro": [
+   "「分 時 日 月 週」五個欄位描述執行時間，50 年歷史的語法至今通行於 Linux crontab、GitHub Actions schedule、雲端排程服務。",
+   "實務坑：時區（CI 多半是 UTC）、錯過的執行不會補跑、整點是全世界的尖峰（本站排 08:07 就是為了避開）；重要任務要配監控，沉默失敗的排程等於沒有排程。"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "crontab guru（語法試算）",
+    "url": "https://crontab.guru/"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] \"I can't give you that tokenizer\"",
+   "text": "今日未歸戶最熱討論（hn、熱度 5746），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  },
+  {
+   "title": "[AI] OpenAI Codex ↔ Claude Code 互操作",
+   "text": "熱度 2138（上升），共 5 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-1"
+  },
+  {
+   "title": "[AI] Claude Code skills 生態爆發",
+   "text": "熱度 1035（持續），共 1 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-2"
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "\"I can't give you that tokenizer\"",
+    "source": "hn",
+    "heat": 5746.5,
+    "url": "https://news.ycombinator.com/item?id=50999227",
+    "what": "Shared via Claude, an AI assistant from Anthropic"
+   },
+   {
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "source": "hn",
+    "heat": 5262.0,
+    "url": "https://news.ycombinator.com/item?id=50995718",
+    "what": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fix"
+   },
+   {
+    "title": "I hope Anthropic don’t bring an end to our luck",
+    "source": "hn",
+    "heat": 3328.5,
+    "url": "https://news.ycombinator.com/item?id=50991352",
+    "what": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it."
+   }
+  ],
+  "software": [
+   {
+    "title": "fastrepl/anarlog",
+    "source": "github",
+    "heat": 475.8,
+    "url": "https://github.com/fastrepl/anarlog",
+    "what": "Open-source, local-first AI notepad for private meetings. Bot-free, loc"
+   }
+  ],
+  "devops": [],
+  "uiux": []
+ },
+ "sections": {
+  "ai": [
+   {
+    "id": "ai-1",
+    "slug": "codex-claude-interop",
+    "title": "OpenAI Codex ↔ Claude Code 互操作",
+    "status": "rising",
+    "heat_today": 2137.5,
+    "heat_trend": [
+     2708.1,
+     2105.1,
+     1316.7,
+     2542.5,
+     81.9,
+     930.6,
+     2137.5
+    ],
+    "what": "當日 5 則相關討論：「sickn33/agentic-awesome-skills — 3,899+ reusable AI agent sk」；「affaan-m/ECC — The agent harness performance optimization sy」；「MengTo/Skills — Agent skills for designers and builders usin」。",
+    "sources": [
+     {
+      "label": "github：sickn33/agentic-awesome-skills — 3,899+ re",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+     },
+     {
+      "label": "github：affaan-m/ECC — The agent harness performan",
+      "url": "https://github.com/affaan-m/ECC"
+     },
+     {
+      "label": "github：MengTo/Skills — Agent skills for designers",
+      "url": "https://github.com/MengTo/Skills"
+     },
+     {
+      "label": "github：kalil0321/reverse-api-engineer — Reverse e",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+     }
+    ]
+   },
+   {
+    "id": "ai-2",
+    "slug": "claude-code-skills-eco",
+    "title": "Claude Code skills 生態爆發",
+    "status": "ongoing",
+    "heat_today": 1035.0,
+    "heat_trend": [
+     0,
+     0,
+     0,
+     0,
+     99.9,
+     169.2,
+     1035.0
+    ],
+    "what": "當日 1 則相關討論：「4k malicious agent skills on skills.sh deliver a Windows inf」。",
+    "sources": [
+     {
+      "label": "hn：4k malicious agent skills on skills.sh del",
+      "url": "https://news.ycombinator.com/item?id=50992330"
+     }
+    ]
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [],
+ "radar": [
+  {
+   "title": "NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent ",
+   "note": "github · 熱度 2954（未歸戶）",
+   "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+   "title": "OpenAI Voyager",
+   "note": "hn · 熱度 2451（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50990681"
+  },
+  {
+   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+   "note": "hn · 熱度 2384（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50994244"
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "note": "hn · 熱度 2274（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=50996047"
+  },
+  {
+   "title": "Leonxlnx/cinetic — Cinematic launch films and motion design from code,",
+   "note": "github · 熱度 1733（未歸戶）",
+   "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+   "title": "NVIDIA/garak — the LLM vulnerability scanner",
+   "note": "github · 熱度 610（未歸戶）",
+   "url": "https://github.com/NVIDIA/garak"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}
