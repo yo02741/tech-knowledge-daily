@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] \"I can't give you that tokenizer\"",
-   "text": "今日未歸戶最熱討論（hn、熱度 5746），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 6147），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -34,7 +34,7 @@
   },
   {
    "title": "[AI] Claude Code skills 生態爆發",
-   "text": "熱度 1035（持續），共 1 則討論；重點連結見對應段落。",
+   "text": "熱度 1041（持續），共 1 則討論；重點連結見對應段落。",
    "deadline": null,
    "topic_ref": "ai-2"
   }
@@ -44,21 +44,21 @@
    {
     "title": "\"I can't give you that tokenizer\"",
     "source": "hn",
-    "heat": 5746.5,
+    "heat": 6147.0,
     "url": "https://news.ycombinator.com/item?id=50999227",
     "what": "Shared via Claude, an AI assistant from Anthropic"
    },
    {
     "title": "Opus 5.6 and Sonnet 5.6",
     "source": "hn",
-    "heat": 5262.0,
+    "heat": 5332.5,
     "url": "https://news.ycombinator.com/item?id=50995718",
     "what": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fix"
    },
    {
     "title": "I hope Anthropic don’t bring an end to our luck",
     "source": "hn",
-    "heat": 3328.5,
+    "heat": 3343.5,
     "url": "https://news.ycombinator.com/item?id=50991352",
     "what": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it."
    }
@@ -117,7 +117,7 @@
     "slug": "claude-code-skills-eco",
     "title": "Claude Code skills 生態爆發",
     "status": "ongoing",
-    "heat_today": 1035.0,
+    "heat_today": 1041.0,
     "heat_trend": [
      0,
      0,
@@ -125,7 +125,7 @@
      0,
      99.9,
      169.2,
-     1035.0
+     1041.0
     ],
     "what": "當日 1 則相關討論：「4k malicious agent skills on skills.sh deliver a Windows inf」。",
     "sources": [
@@ -149,17 +149,17 @@
   },
   {
    "title": "OpenAI Voyager",
-   "note": "hn · 熱度 2451（未歸戶）",
+   "note": "hn · 熱度 2469（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50990681"
   },
   {
    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-   "note": "hn · 熱度 2384（未歸戶）",
+   "note": "hn · 熱度 2404（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50994244"
   },
   {
    "title": "Upload your agent logs to accelerate open-source LLM research",
-   "note": "hn · 熱度 2274（未歸戶）",
+   "note": "hn · 熱度 2361（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=50996047"
   },
   {
