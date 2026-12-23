@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Mistral Discovery: Frontier AI in the hands of scientists",
-   "text": "今日未歸戶最熱討論（hn、熱度 4702），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 4822），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,23 +44,22 @@
    {
     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
     "source": "hn",
-    "heat": 4702.5,
+    "heat": 4822.5,
     "url": "https://news.ycombinator.com/item?id=51008586",
     "what": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
    },
    {
     "title": "Claude Opus 5.6 requires data retention by default",
     "source": "hn",
-    "heat": 2340.0,
+    "heat": 2353.5,
     "url": "https://news.ycombinator.com/item?id=51009951",
     "what": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change."
    },
    {
-    "title": "NVIDIA/NOCA",
-    "source": "github",
-    "heat": 2266.2,
-    "url": "https://github.com/NVIDIA/NOCA",
-    "what": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop,"
+    "title": "Ask HN: Are you going to stop using Claude at work?",
+    "source": "hn",
+    "heat": 2274.0,
+    "url": "https://news.ycombinator.com/item?id=51010756"
    }
   ],
   "software": [],
@@ -139,9 +138,14 @@
  "tracking": [],
  "radar": [
   {
-   "title": "Ask HN: Are you going to stop using Claude at work?",
-   "note": "hn · 熱度 2244（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=51010756"
+   "title": "NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent ",
+   "note": "github · 熱度 2266（未歸戶）",
+   "url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+   "title": "Starship Caught",
+   "note": "hn · 熱度 1764（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51012156"
   },
   {
    "title": "Leonxlnx/cinetic — Cinematic launch films and motion design from code,",
@@ -149,19 +153,14 @@
    "url": "https://github.com/Leonxlnx/cinetic"
   },
   {
-   "title": "Starship Caught",
-   "note": "hn · 熱度 1688（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=51012156"
-  },
-  {
    "title": "Google got Gemini back to the frontier",
-   "note": "hn · 熱度 1302（未歸戶）",
+   "note": "hn · 熱度 1420（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51012173"
   },
   {
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "note": "hn · 熱度 1202（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=51010557"
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on",
+   "note": "hn · 熱度 1334（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51016411"
   },
   {
    "title": "NVIDIA/garak — the LLM vulnerability scanner",
