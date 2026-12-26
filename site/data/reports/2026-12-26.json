@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Opus disagreed with my decisions changed my project and lied",
-   "text": "今日未歸戶最熱討論（hn、熱度 3126），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 3146），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,19 +44,19 @@
    {
     "title": "Opus disagreed with my decisions changed my project and lied about it",
     "source": "hn",
-    "heat": 3126.0,
+    "heat": 3145.5,
     "url": "https://news.ycombinator.com/item?id=51048937"
    },
    {
     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
     "source": "hn",
-    "heat": 1213.5,
+    "heat": 1342.5,
     "url": "https://news.ycombinator.com/item?id=51053188"
    },
    {
     "title": "Inference Cooperative",
     "source": "hn",
-    "heat": 1185.0,
+    "heat": 1246.5,
     "url": "https://news.ycombinator.com/item?id=51050669",
     "what": "Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies."
    }
@@ -146,17 +146,17 @@
  "radar": [
   {
    "title": "Open-source AI backers are organizing for a Washington fight",
-   "note": "hn · 熱度 2256（未歸戶）",
+   "note": "hn · 熱度 2266（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51027595"
   },
   {
    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environ",
-   "note": "hn · 熱度 1158（未歸戶）",
+   "note": "hn · 熱度 1198（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51050528"
   },
   {
    "title": "Freenet 1.0",
-   "note": "hn · 熱度 1096（未歸戶）",
+   "note": "hn · 熱度 1156（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51052051"
   },
   {
