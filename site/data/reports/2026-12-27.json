@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] If using Opus 5.6, check your projects and skills with a dif",
-   "text": "今日未歸戶最熱討論（hn、熱度 2154），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 2168），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -44,13 +44,13 @@
    {
     "title": "If using Opus 5.6, check your projects and skills with a different provider",
     "source": "hn",
-    "heat": 2154.0,
+    "heat": 2167.5,
     "url": "https://news.ycombinator.com/item?id=51062162"
    },
    {
     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
     "source": "hn",
-    "heat": 978.0,
+    "heat": 976.5,
     "url": "https://news.ycombinator.com/item?id=51062008",
     "what": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,"
    },
@@ -147,12 +147,12 @@
  "radar": [
   {
    "title": "Tell HN: Everyone is building something and no one is using anything",
-   "note": "hn · 熱度 2110（未歸戶）",
+   "note": "hn · 熱度 2180（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51061881"
   },
   {
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 month",
-   "note": "hn · 熱度 1123（未歸戶）",
+   "note": "hn · 熱度 1162（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51062875"
   },
   {
@@ -162,12 +162,12 @@
   },
   {
    "title": "The bitter lesson of biology: Compute doesn’t always win",
-   "note": "hn · 熱度 526（未歸戶）",
+   "note": "hn · 熱度 550（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51061657"
   },
   {
    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "note": "hn · 熱度 488（未歸戶）",
+   "note": "hn · 熱度 524（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51066798"
   },
   {
