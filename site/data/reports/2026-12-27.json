@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-27",
+ "weekday": "日",
+ "generated": "template",
+ "tech_intro": {
+  "id": "do-slo",
+  "domain": "devops",
+  "term": "SLI / SLO / 錯誤預算",
+  "tagline": "「多穩才算夠穩」的量化答案",
+  "intro": [
+   "SLI 是量測值（如成功率 99.95%），SLO 是目標（承諾 99.9%），兩者的差就是錯誤預算——這季還可以「壞」多久。",
+   "錯誤預算把穩定性變成可花費的資源：預算充足就大膽發新功能，燒完就凍結上線專心還債——工程與產品之間終於有了共同語言。"
+  ],
+  "level": "進階",
+  "links": [
+   {
+    "label": "Google SRE Book：Service Level Objectives",
+    "url": "https://sre.google/sre-book/service-level-objectives/"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] If using Opus 5.6, check your projects and skills with a dif",
+   "text": "今日未歸戶最熱討論（hn、熱度 2154），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  },
+  {
+   "title": "[AI] OpenAI Codex ↔ Claude Code 互操作",
+   "text": "熱度 4873（持續），共 7 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-1"
+  },
+  {
+   "title": "[AI] Claude Code skills 生態爆發",
+   "text": "熱度 630（持續），共 2 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-2"
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "source": "hn",
+    "heat": 2154.0,
+    "url": "https://news.ycombinator.com/item?id=51062162"
+   },
+   {
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "source": "hn",
+    "heat": 978.0,
+    "url": "https://news.ycombinator.com/item?id=51062008",
+    "what": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,"
+   },
+   {
+    "title": "future-agi/future-agi",
+    "source": "github",
+    "heat": 815.4,
+    "url": "https://github.com/future-agi/future-agi",
+    "what": "Open-source, end-to-end platform for evaluating, observing, and im"
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": [
+   {
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "source": "github",
+    "heat": 389.7,
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "what": "An AI skill that provides design intelligence for b"
+   }
+  ]
+ },
+ "sections": {
+  "ai": [
+   {
+    "id": "ai-1",
+    "slug": "codex-claude-interop",
+    "title": "OpenAI Codex ↔ Claude Code 互操作",
+    "status": "ongoing",
+    "heat_today": 4872.6,
+    "heat_trend": [
+     930.6,
+     2137.5,
+     4630.5,
+     1542.3,
+     7888.8,
+     7465.5,
+     4872.6
+    ],
+    "what": "當日 7 則相關討論：「stablyai/orca — Orca lets you run a fleet of bots with your 」；「kalil0321/reverse-api-engineer — Reverse engineer any websit」；「pingdotgg/t3code — The best way to control Claude Code, Code」。",
+    "sources": [
+     {
+      "label": "github：stablyai/orca — Orca lets you run a fleet ",
+      "url": "https://github.com/stablyai/orca"
+     },
+     {
+      "label": "github：kalil0321/reverse-api-engineer — Reverse e",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+     },
+     {
+      "label": "github：pingdotgg/t3code — The best way to control",
+      "url": "https://github.com/pingdotgg/t3code"
+     },
+     {
+      "label": "github：yushui2022/Moltskin-Browser — Open-source ",
+      "url": "https://github.com/yushui2022/Moltskin-Browser"
+     }
+    ]
+   },
+   {
+    "id": "ai-2",
+    "slug": "claude-code-skills-eco",
+    "title": "Claude Code skills 生態爆發",
+    "status": "ongoing",
+    "heat_today": 630.0,
+    "heat_trend": [
+     169.2,
+     1041.0,
+     233.1,
+     523.8,
+     737.1,
+     446.4,
+     630.0
+    ],
+    "what": "當日 2 則相關討論：「0x0funky/agent-sprite-forge — Agent skills that turn a reque」；「Jakeschincariol/youtube-agent-skill — Eleven Claude skills t」。",
+    "sources": [
+     {
+      "label": "github：0x0funky/agent-sprite-forge — Agent skills",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+     },
+     {
+      "label": "github：Jakeschincariol/youtube-agent-skill — Elev",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+     }
+    ]
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [],
+ "radar": [
+  {
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "note": "hn · 熱度 2110（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51061881"
+  },
+  {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 month",
+   "note": "hn · 熱度 1123（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51062875"
+  },
+  {
+   "title": "google-gemini/demolab — Skills, prompts, and scripts used to build and",
+   "note": "github · 熱度 666（未歸戶）",
+   "url": "https://github.com/google-gemini/demolab"
+  },
+  {
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "note": "hn · 熱度 526（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51061657"
+  },
+  {
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "note": "hn · 熱度 488（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51066798"
+  },
+  {
+   "title": "alibaba/open-code-review — Secure, fast, efficient, battle-tested at A",
+   "note": "github · 熱度 390（未歸戶）",
+   "url": "https://github.com/alibaba/open-code-review"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}
