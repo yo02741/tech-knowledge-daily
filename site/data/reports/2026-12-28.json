@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] Anthropic engineer confirms putting a trojan in Claude Deskt",
-   "text": "今日未歸戶最熱討論（hn、熱度 3302），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 4168），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -38,7 +38,7 @@
    {
     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "source": "hn",
-    "heat": 3301.5,
+    "heat": 4168.5,
     "url": "https://news.ycombinator.com/item?id=51080837"
    },
    {
@@ -51,7 +51,7 @@
    {
     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "source": "hn",
-    "heat": 1153.5,
+    "heat": 1404.0,
     "url": "https://news.ycombinator.com/item?id=51079241"
    }
   ],
@@ -122,12 +122,12 @@
  "radar": [
   {
    "title": "Pulling up the ladder, locking down the future",
-   "note": "hn · 熱度 1646（未歸戶）",
+   "note": "hn · 熱度 1725（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51074546"
   },
   {
    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Clau",
-   "note": "hn · 熱度 998（未歸戶）",
+   "note": "hn · 熱度 1014（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51080871"
   },
   {
@@ -137,12 +137,12 @@
   },
   {
    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-   "note": "hn · 熱度 842（未歸戶）",
+   "note": "hn · 熱度 844（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51074534"
   },
   {
    "title": "New Collision Attacks on SHA-512",
-   "note": "hn · 熱度 679（未歸戶）",
+   "note": "hn · 熱度 694（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51072633"
   },
   {
