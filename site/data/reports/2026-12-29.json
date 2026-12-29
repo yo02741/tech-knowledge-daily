@@ -21,8 +21,8 @@
  },
  "tldr": [
   {
-   "title": "[新訊] Anthropic is stealing researchers' work and banning their ac",
-   "text": "今日未歸戶最熱討論（hn、熱度 6759），詳見對應群集的「今日新訊」。",
+   "title": "[新訊] Time to DeClaude",
+   "text": "今日未歸戶最熱討論（hn、熱度 5520），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -36,24 +36,24 @@
  "fresh": {
   "ai": [
    {
-    "title": "Anthropic is stealing researchers' work and banning their accounts?",
-    "source": "hn",
-    "heat": 6759.0,
-    "url": "https://news.ycombinator.com/item?id=51086611"
-   },
-   {
     "title": "Time to DeClaude",
     "source": "hn",
-    "heat": 5301.0,
+    "heat": 5520.0,
     "url": "https://news.ycombinator.com/item?id=51093837",
     "what": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel."
    },
    {
     "title": "Check if Claude Desktop's hidden device check ran on your computer",
     "source": "hn",
-    "heat": 3165.0,
+    "heat": 3259.5,
     "url": "https://news.ycombinator.com/item?id=51093851",
     "what": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check"
+   },
+   {
+    "title": "Removing a fraud prevention test from Claude",
+    "source": "hn",
+    "heat": 2107.5,
+    "url": "https://news.ycombinator.com/item?id=51097445"
    }
   ],
   "software": [],
@@ -115,8 +115,13 @@
  "radar": [
   {
    "title": "US launches airstrikes on Cuba",
-   "note": "hn · 熱度 2087（未歸戶）",
+   "note": "hn · 熱度 2132（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51083354"
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "note": "hn · 熱度 2072（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51093131"
   },
   {
    "title": "Panniantong/Agent-Reach — Give your AI agent eyes to see the entire in",
@@ -124,14 +129,9 @@
    "url": "https://github.com/Panniantong/Agent-Reach"
   },
   {
-   "title": "The Mind of a DeepSeek Engineer",
-   "note": "hn · 熱度 1886（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=51093131"
-  },
-  {
-   "title": "Removing a fraud prevention test from Claude",
-   "note": "hn · 熱度 1713（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=51097445"
+   "title": "Fraude – Anthropic Wall of Shame",
+   "note": "hn · 熱度 1612（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51093899"
   },
   {
    "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
