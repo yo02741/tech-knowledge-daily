@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] I'm starting to feel like I need a lawyer present when talki",
-   "text": "今日未歸戶最熱討論（hn、熱度 3422），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 3458），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -38,13 +38,13 @@
    {
     "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
     "source": "hn",
-    "heat": 3421.5,
+    "heat": 3457.5,
     "url": "https://news.ycombinator.com/item?id=51104148"
    },
    {
     "title": "Why Anthropic is a bad company",
     "source": "hn",
-    "heat": 2526.0,
+    "heat": 2605.5,
     "url": "https://news.ycombinator.com/item?id=51107845",
     "what": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude"
    },
@@ -115,18 +115,18 @@
  "radar": [
   {
    "title": "Unauthorized exfiltration from a testing environment",
-   "note": "hn · 熱度 2041（未歸戶）",
+   "note": "hn · 熱度 2059（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51104011"
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "note": "hn · 熱度 1732（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51105330"
   },
   {
    "title": "thisnick/agent-wechat — Open source WeChat client alternative for desk",
    "note": "github · 熱度 1689（未歸戶）",
    "url": "https://github.com/thisnick/agent-wechat"
-  },
-  {
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "note": "hn · 熱度 1689（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=51105330"
   },
   {
    "title": "Panniantong/Agent-Reach — Give your AI agent eyes to see the entire in",
@@ -135,13 +135,13 @@
   },
   {
    "title": "A 26-year-old glibc bug that gives you root without a password",
-   "note": "hn · 熱度 1204（未歸戶）",
+   "note": "hn · 熱度 1296（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51109070"
   },
   {
-   "title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agent",
-   "note": "github · 熱度 1021（未歸戶）",
-   "url": "https://github.com/mattpocock/skills"
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgme",
+   "note": "hn · 熱度 1202（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51114459"
   }
  ],
  "data_quality": [
