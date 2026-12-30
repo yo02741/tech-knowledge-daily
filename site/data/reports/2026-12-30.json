@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-30",
+ "weekday": "三",
+ "generated": "template",
+ "tech_intro": {
+  "id": "be-orm-tradeoff",
+  "domain": "backend",
+  "term": "ORM 的取捨",
+  "tagline": "物件與資料表之間的翻譯官，翻譯必有損耗",
+  "intro": [
+   "ORM 讓你用物件操作資料庫、免寫重複的 CRUD SQL，還附贈遷移與型別安全；但在複雜 join、聚合、批次操作時，生成的 SQL 常常低效（N+1 查詢是經典災難）。",
+   "成熟的態度不是站隊：簡單 CRUD 讓 ORM 代勞，關鍵路徑的查詢直接寫 SQL 並看執行計畫。"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "維基百科：Object–relational mapping",
+    "url": "https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] I'm starting to feel like I need a lawyer present when talki",
+   "text": "今日未歸戶最熱討論（hn、熱度 3422），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  },
+  {
+   "title": "[AI] Claude Code skills 生態爆發",
+   "text": "熱度 1933（上升），共 2 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-1"
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "source": "hn",
+    "heat": 3421.5,
+    "url": "https://news.ycombinator.com/item?id=51104148"
+   },
+   {
+    "title": "Why Anthropic is a bad company",
+    "source": "hn",
+    "heat": 2526.0,
+    "url": "https://news.ycombinator.com/item?id=51107845",
+    "what": "Anthropic: The Terrible, Horrible, No Good, Very Bad Company - It's time to #declaude"
+   },
+   {
+    "title": "BitterSecurity/Decepticon",
+    "source": "github",
+    "heat": 2257.2,
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "what": "Autonomous Hacking Agent for Red Team"
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "sections": {
+  "ai": [
+   {
+    "id": "ai-1",
+    "slug": "claude-code-skills-eco",
+    "title": "Claude Code skills 生態爆發",
+    "status": "rising",
+    "heat_today": 1933.2,
+    "heat_trend": [
+     523.8,
+     737.1,
+     446.4,
+     630.0,
+     693.0,
+     1575.9,
+     1933.2
+    ],
+    "what": "當日 2 則相關討論：「0x0funky/agent-sprite-forge — Agent skills that turn a reque」；「ComposioHQ/awesome-claude-skills — A curated list of awesome」。",
+    "sources": [
+     {
+      "label": "github：0x0funky/agent-sprite-forge — Agent skills",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+     },
+     {
+      "label": "github：ComposioHQ/awesome-claude-skills — A curat",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+     }
+    ]
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [
+  {
+   "slug": "codex-claude-interop",
+   "title": "OpenAI Codex ↔ Claude Code 互操作",
+   "status": "ongoing",
+   "domain": "ai",
+   "heat_today": 2803.5,
+   "heat_trend": [
+    1542.3,
+    7888.8,
+    7465.5,
+    4872.6,
+    2863.8,
+    2893.5,
+    2803.5
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "Unauthorized exfiltration from a testing environment",
+   "note": "hn · 熱度 2041（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51104011"
+  },
+  {
+   "title": "thisnick/agent-wechat — Open source WeChat client alternative for desk",
+   "note": "github · 熱度 1689（未歸戶）",
+   "url": "https://github.com/thisnick/agent-wechat"
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "note": "hn · 熱度 1689（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51105330"
+  },
+  {
+   "title": "Panniantong/Agent-Reach — Give your AI agent eyes to see the entire in",
+   "note": "github · 熱度 1508（未歸戶）",
+   "url": "https://github.com/Panniantong/Agent-Reach"
+  },
+  {
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "note": "hn · 熱度 1204（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51109070"
+  },
+  {
+   "title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agent",
+   "note": "github · 熱度 1021（未歸戶）",
+   "url": "https://github.com/mattpocock/skills"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}
