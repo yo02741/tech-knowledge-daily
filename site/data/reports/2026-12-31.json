@@ -22,7 +22,7 @@
  "tldr": [
   {
    "title": "[新訊] How LLMs work, an intuitive and visual guide",
-   "text": "今日未歸戶最熱討論（hn、熱度 3072），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 3258），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
@@ -38,7 +38,7 @@
    {
     "title": "How LLMs work, an intuitive and visual guide",
     "source": "hn",
-    "heat": 3072.0,
+    "heat": 3258.0,
     "url": "https://news.ycombinator.com/item?id=51120884",
     "what": "How would you write a program that completes “The capital of France is”? Try sampling one token at a time."
    },
@@ -52,7 +52,7 @@
    {
     "title": "SpaceX used Anthropic AI to train Grok",
     "source": "hn",
-    "heat": 2121.0,
+    "heat": 2152.5,
     "url": "https://news.ycombinator.com/item?id=51121955"
    }
   ],
@@ -128,8 +128,13 @@
   },
   {
    "title": "Shrooms.md – recreational drugs for your agent",
-   "note": "hn · 熱度 1716（未歸戶）",
+   "note": "hn · 熱度 1840（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51120843"
+  },
+  {
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Su",
+   "note": "hn · 熱度 1662（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51127182"
   },
   {
    "title": "mattpocock/skills — Skills for Real Engineers. Straight from my .agent",
@@ -138,17 +143,12 @@
   },
   {
    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "note": "hn · 熱度 1496（未歸戶）",
+   "note": "hn · 熱度 1504（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51090202"
   },
   {
-   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Su",
-   "note": "hn · 熱度 1464（未歸戶）",
-   "url": "https://news.ycombinator.com/item?id=51127182"
-  },
-  {
    "title": "Ladybird is now available for Windows",
-   "note": "hn · 熱度 1318（未歸戶）",
+   "note": "hn · 熱度 1372（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51120999"
   }
  ],
