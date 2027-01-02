@@ -22,13 +22,13 @@
  "tldr": [
   {
    "title": "[新訊] Tell HN: You can't ever change your Anthropic email",
-   "text": "今日未歸戶最熱討論（hn、熱度 1700），詳見對應群集的「今日新訊」。",
+   "text": "今日未歸戶最熱討論（hn、熱度 1702），詳見對應群集的「今日新訊」。",
    "deadline": null,
    "topic_ref": null
   },
   {
    "title": "[AI] OpenAI Codex ↔ Claude Code 互操作",
-   "text": "熱度 4620（上升），共 8 則討論；重點連結見對應段落。",
+   "text": "熱度 1701（持續），共 7 則討論；重點連結見對應段落。",
    "deadline": null,
    "topic_ref": "ai-1"
   },
@@ -44,13 +44,13 @@
    {
     "title": "Tell HN: You can't ever change your Anthropic email",
     "source": "hn",
-    "heat": 1699.5,
+    "heat": 1702.5,
     "url": "https://news.ycombinator.com/item?id=51145835"
    },
    {
     "title": "Newer Claude seems more willing to implement user tracking",
     "source": "hn",
-    "heat": 1029.0,
+    "heat": 1054.5,
     "url": "https://news.ycombinator.com/item?id=51148557",
     "what": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…"
    },
@@ -64,17 +64,17 @@
   ],
   "software": [
    {
+    "title": "The frustrations of Show HN in the AI age",
+    "source": "hn",
+    "heat": 960.0,
+    "url": "https://news.ycombinator.com/item?id=51147905"
+   },
+   {
     "title": "physicsdolphin/nv-uefi-unlocker",
     "source": "github",
     "heat": 938.4,
     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
     "what": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC e"
-   },
-   {
-    "title": "The frustrations of Show HN in the AI age",
-    "source": "hn",
-    "heat": 925.0,
-    "url": "https://news.ycombinator.com/item?id=51147905"
    },
    {
     "title": "shinyobjectz/raea",
@@ -93,8 +93,8 @@
     "id": "ai-1",
     "slug": "codex-claude-interop",
     "title": "OpenAI Codex ↔ Claude Code 互操作",
-    "status": "rising",
-    "heat_today": 4620.0,
+    "status": "ongoing",
+    "heat_today": 1701.0,
     "heat_trend": [
      4872.6,
      2863.8,
@@ -102,14 +102,10 @@
      2803.5,
      2963.7,
      935.4,
-     4620.0
+     1701.0
     ],
-    "what": "當日 8 則相關討論：「Codex Desktop sends raw Git diffs to analytics with analytic」；「0x0funky/agent-sprite-forge — Agent skills that make 2D game」；「heygen-com/hyperframes — Open-source AI video editor: edit y」。",
+    "what": "當日 7 則相關討論：「0x0funky/agent-sprite-forge — Agent skills that make 2D game」；「heygen-com/hyperframes — Open-source AI video editor: edit y」；「yushui2022/Moltskin-Browser — Open-source anti-detect finger」。",
     "sources": [
-     {
-      "label": "hn：Codex Desktop sends raw Git diffs to analy",
-      "url": "https://news.ycombinator.com/item?id=51143884"
-     },
      {
       "label": "github：0x0funky/agent-sprite-forge — Agent skills",
       "url": "https://github.com/0x0funky/agent-sprite-forge"
@@ -121,6 +117,10 @@
      {
       "label": "github：yushui2022/Moltskin-Browser — Open-source ",
       "url": "https://github.com/yushui2022/Moltskin-Browser"
+     },
+     {
+      "label": "github：ruvnet/ruflo — 🌊 The original agent harnes",
+      "url": "https://github.com/ruvnet/ruflo"
      }
     ]
    },
@@ -156,17 +156,17 @@
  "radar": [
   {
    "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "note": "hn · 熱度 1234（未歸戶）",
+   "note": "hn · 熱度 1242（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51136885"
   },
   {
    "title": "localhost has automatic subdomains",
-   "note": "hn · 熱度 1055（未歸戶）",
+   "note": "hn · 熱度 1062（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51146184"
   },
   {
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
-   "note": "hn · 熱度 1002（未歸戶）",
+   "note": "hn · 熱度 1056（未歸戶）",
    "url": "https://news.ycombinator.com/item?id=51146328"
   },
   {

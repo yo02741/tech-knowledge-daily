@@ -157,11 +157,11 @@
     },
     {
      "date": "2027-01-02",
-     "heat": 4620.0,
-     "mentions": 8
+     "heat": 1701.0,
+     "mentions": 7
     }
    ],
-   "status": "rising",
+   "status": "ongoing",
    "note": "openai/codex-plugin-cc 官方外掛讓 Claude Code 委派 Codex",
    "terms": [
     "Codex",
