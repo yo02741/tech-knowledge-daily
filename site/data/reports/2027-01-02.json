@@ -1,0 +1,230 @@
+{
+ "date": "2027-01-02",
+ "weekday": "六",
+ "generated": "template",
+ "tech_intro": {
+  "id": "ai-context-window",
+  "domain": "ai",
+  "term": "Context Window",
+  "tagline": "模型一次「看得見」的文字量上限",
+  "intro": [
+   "LLM 每次推理只能處理固定長度的輸入＋輸出（以 token 計），這個範圍就是 context window。超出的內容模型完全不知道，就像跟一個只記得最近幾頁對話的人聊天。",
+   "窗口越大越能塞進整份文件或整個程式庫，但成本與延遲也隨之上升，所以「怎麼挑重點塞進窗口」（檢索、摘要、壓縮）成了一門工程學。"
+  ],
+  "level": "入門",
+  "links": [
+   {
+    "label": "Anthropic：Context windows",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/context-windows"
+   }
+  ]
+ },
+ "tldr": [
+  {
+   "title": "[新訊] Tell HN: You can't ever change your Anthropic email",
+   "text": "今日未歸戶最熱討論（hn、熱度 1700），詳見對應群集的「今日新訊」。",
+   "deadline": null,
+   "topic_ref": null
+  },
+  {
+   "title": "[AI] OpenAI Codex ↔ Claude Code 互操作",
+   "text": "熱度 4620（上升），共 8 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-1"
+  },
+  {
+   "title": "[AI] Claude Code skills 生態爆發",
+   "text": "熱度 159（退燒），共 1 則討論；重點連結見對應段落。",
+   "deadline": null,
+   "topic_ref": "ai-2"
+  }
+ ],
+ "fresh": {
+  "ai": [
+   {
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "source": "hn",
+    "heat": 1699.5,
+    "url": "https://news.ycombinator.com/item?id=51145835"
+   },
+   {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "source": "hn",
+    "heat": 1029.0,
+    "url": "https://news.ycombinator.com/item?id=51148557",
+    "what": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…"
+   },
+   {
+    "title": "mattpocock/skills",
+    "source": "github",
+    "heat": 945.9,
+    "url": "https://github.com/mattpocock/skills",
+    "what": "Skills for Real Engineers. Straight from my .agents directory."
+   }
+  ],
+  "software": [
+   {
+    "title": "physicsdolphin/nv-uefi-unlocker",
+    "source": "github",
+    "heat": 938.4,
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "what": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC e"
+   },
+   {
+    "title": "The frustrations of Show HN in the AI age",
+    "source": "hn",
+    "heat": 925.0,
+    "url": "https://news.ycombinator.com/item?id=51147905"
+   },
+   {
+    "title": "shinyobjectz/raea",
+    "source": "github",
+    "heat": 608.4,
+    "url": "https://github.com/shinyobjectz/raea",
+    "what": "Render Anything Engine: tell your AI what to make. Videos, motion grap"
+   }
+  ],
+  "devops": [],
+  "uiux": []
+ },
+ "sections": {
+  "ai": [
+   {
+    "id": "ai-1",
+    "slug": "codex-claude-interop",
+    "title": "OpenAI Codex ↔ Claude Code 互操作",
+    "status": "rising",
+    "heat_today": 4620.0,
+    "heat_trend": [
+     4872.6,
+     2863.8,
+     2893.5,
+     2803.5,
+     2963.7,
+     935.4,
+     4620.0
+    ],
+    "what": "當日 8 則相關討論：「Codex Desktop sends raw Git diffs to analytics with analytic」；「0x0funky/agent-sprite-forge — Agent skills that make 2D game」；「heygen-com/hyperframes — Open-source AI video editor: edit y」。",
+    "sources": [
+     {
+      "label": "hn：Codex Desktop sends raw Git diffs to analy",
+      "url": "https://news.ycombinator.com/item?id=51143884"
+     },
+     {
+      "label": "github：0x0funky/agent-sprite-forge — Agent skills",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+     },
+     {
+      "label": "github：heygen-com/hyperframes — Open-source AI vi",
+      "url": "https://github.com/heygen-com/hyperframes"
+     },
+     {
+      "label": "github：yushui2022/Moltskin-Browser — Open-source ",
+      "url": "https://github.com/yushui2022/Moltskin-Browser"
+     }
+    ]
+   },
+   {
+    "id": "ai-2",
+    "slug": "claude-code-skills-eco",
+    "title": "Claude Code skills 生態爆發",
+    "status": "fading",
+    "heat_today": 159.3,
+    "heat_trend": [
+     630.0,
+     693.0,
+     1575.9,
+     1933.2,
+     2542.5,
+     1134.0,
+     159.3
+    ],
+    "what": "當日 1 則相關討論：「NVIDIA/SkillEvaluator — Multi-tier framework for evaluating 」。",
+    "sources": [
+     {
+      "label": "github：NVIDIA/SkillEvaluator — Multi-tier framewo",
+      "url": "https://github.com/NVIDIA/SkillEvaluator"
+     }
+    ]
+   }
+  ],
+  "software": [],
+  "devops": [],
+  "uiux": []
+ },
+ "tracking": [],
+ "radar": [
+  {
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "note": "hn · 熱度 1234（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51136885"
+  },
+  {
+   "title": "localhost has automatic subdomains",
+   "note": "hn · 熱度 1055（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51146184"
+  },
+  {
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "note": "hn · 熱度 1002（未歸戶）",
+   "url": "https://news.ycombinator.com/item?id=51146328"
+  },
+  {
+   "title": "firecrawl/firecrawl — Firecrawl is the knowledge infrastructure to mak",
+   "note": "github · 熱度 818（未歸戶）",
+   "url": "https://github.com/firecrawl/firecrawl"
+  },
+  {
+   "title": "opendatalab/MinerU — Transforms complex documents like PDFs and Office",
+   "note": "github · 熱度 553（未歸戶）",
+   "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+   "title": "cursor/plugins — Cursor plugin specification and official plugins",
+   "note": "github · 熱度 447（未歸戶）",
+   "url": "https://github.com/cursor/plugins"
+  }
+ ],
+ "data_quality": [
+  {
+   "source": "reddit-ClaudeAI",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-ExperiencedDevs",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-LocalLLaMA",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-MachineLearning",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-UXDesign",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-devops",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-programming",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-web_design",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "reddit-webdev",
+   "note": "來源狀態：failed"
+  },
+  {
+   "source": "報告產生方式",
+   "note": "CI 模板版（純統計）；本機 /daily 可升級為 Claude 敘事版"
+  }
+ ]
+}

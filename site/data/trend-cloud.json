@@ -1,60 +1,42 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "window_days": 14,
  "items": [
   {
    "slug": "codex-claude-interop",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Codex",
-   "weight": 44552.1,
-   "status": "fading",
+   "weight": 46629.6,
+   "status": "rising",
    "domain": "ai",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "slug": "codex-claude-interop#1",
    "display": "OpenAI Codex ↔ Claude Code 互操作",
    "label": "Claude Code",
-   "weight": 31186.5,
-   "status": "fading",
+   "weight": 32640.7,
+   "status": "rising",
    "domain": "ai",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "slug": "claude-code-skills-eco",
    "display": "Claude Code skills 生態爆發",
    "label": "Agent Skills",
-   "weight": 11759.1,
-   "status": "ongoing",
+   "weight": 11918.4,
+   "status": "fading",
    "domain": "ai",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "slug": "claude-code-skills-eco#1",
    "display": "Claude Code skills 生態爆發",
    "label": "caveman",
-   "weight": 8231.4,
-   "status": "ongoing",
+   "weight": 8342.9,
+   "status": "fading",
    "domain": "ai",
-   "last_seen": "2027-01-01"
-  },
-  {
-   "slug": "design-ai-prototyping",
-   "display": "設計稿 → AI 原型工作流（Figma × Claude）",
-   "label": "Figma",
-   "weight": 20.7,
-   "status": "fading",
-   "domain": "uiux",
-   "last_seen": "2026-12-19"
-  },
-  {
-   "slug": "design-ai-prototyping#1",
-   "display": "設計稿 → AI 原型工作流（Figma × Claude）",
-   "label": "AI Prototyping",
-   "weight": 14.5,
-   "status": "fading",
-   "domain": "uiux",
-   "last_seen": "2026-12-19"
+   "last_seen": "2027-01-02"
   }
  ]
 }
